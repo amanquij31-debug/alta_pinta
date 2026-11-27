@@ -1,9 +1,134 @@
-﻿categoria,nombre,descripcion
-gorros,Gorro Alta Pinta Classic,Gorro bordado con logo frontal.
-gorros,Gorro Alta Pinta basico,Gorro bordado con logo frontal.
-morrales,Morral basico 1,Morral basico 1
-morrales,Morral basico 2,Morral basico 2
-mochilas,Mochila basica 2,Mochila basica 2
-billeteras,Billetera negra,Billetera negra
-billeteras,Billetera oscura,Billetera negra
-bandoleras,Bandolera negra original,Bandolera negra original logo
+﻿categoria;nombre;descripcion
+gorros;Gorro Alta Pinta Classic;Gorro bordado con logo frontal.
+gorros;Gorro Alta Pinta basico;Gorro bordado con logo frontal.
+morrales;Morral basico 1;Morral basico 1
+morrales;Morral basico 2;Morral basico 2
+mochilas;"BLACK AND WHITE 
+100% original ";349 soles
+mochilas;"Total black 
+100% original"; 359 soles
+mochilas;"SPRAYGROUND 
+100% original";349 soles
+mochilas;"SPRAYGROUND OCEAN 
+100% original ";299 soles
+mochilas;"SPRAYGROUND RICO MCPATO 
+100% original ";359 soles
+mochilas;"RICK AND MORTY 
+100% original ";309 soles
+mochilas;"Sprayground 
+100% original ";359 soles
+mochilas;"Sprayground 
+100% origen ";369 soles
+mochilas;"SPRAYGROUND SNOOPY 
+100% origen";379 soles
+mochilas;"SPRAYGROUND TOTAL BLACK 
+100% ORIGEN";369 soles
+mochilas;"SPRAYGROUND DENIN WORLD 
+100% ORIGEN ";429 soles
+mochilas;"SPRAYGROUND BOCA APELUCHADA 
+A1/ BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND BOCA APELUCHADA 
+A1/ BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND SUBLIMADO 
+A1/ NO INCLUYE BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND SUBLIMADO 
+A1/ NO INCLUYE BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND SUBLIMADO 
+A1/ NO INCLUYE BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND SUBLIMADO 
+A1/ NO INCLUYE BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND SUBLIMADO 
+A1/ NO INCLUYE BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND SUBLIMADO 
+A1/ NO INCLUYE BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND SUBLIMADO 
+A1/ NO INCLUYE BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND SUBLIMADO 
+A1/ NO INCLUYE BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND SUBLIMADO 
+A1/ NO INCLUYE BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND SUBLIMADO 
+A1/ NO INCLUYE BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND SUBLIMADO 
+A1/ NO INCLUYE BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND SUBLIMADO 
+A1/ NO INCLUYE BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND SUBLIMADO 
+A1/ NO INCLUYE BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND SUBLIMADO 
+A1/ NO INCLUYE BOLSILLO SECRETO ";115 soles
+mochilas;"SPRAYGROUND A1 
+BRILLOSO/ NO INCLUYE BOLSILLO SECRETO";129 soles
+mochilas;"SPRAYGROUND A1 
+BRILLOSO/ NO INCLUYE BOLSILLO SECRETO";129 soles
+mochilas;"SPRAYGROUND A1 
+BRILLOSO/ NO INCLUYE BOLSILLO SECRETO";129 soles
+mochilas;"SPRAYGROUND A1 
+SUBLIMADO TOTAL/ NO INCLUYE BOLSILLO SECRETO/ INCLUYE BOLSILLO TRASERO";115 soles
+mochilas;"SPRAYGROUND A1 
+SUBLIMADO TOTAL/ NO INCLUYE BOLSILLO SECRETO/ INCLUYE BOLSILLO TRASERO";115 soles
+mochilas;"SPRAYGROUND A1 
+SUBLIMADO TOTAL/ NO INCLUYE BOLSILLO SECRETO/ INCLUYE BOLSILLO TRASERO";115 soles
+mochilas;"SPRAYGROUND A1 
+SUBLIMADO TOTAL/ NO INCLUYE BOLSILLO SECRETO/ INCLUYE BOLSILLO TRASERO";115 soles
+mochilas;"SPRAYGROUND A1 
+INCLUYE BOLSILLO SECRETO";130 soles
+mochilas;"SPRAYGROUND A1 
+INCLUYE BOLSILLO SECRETO";130 soles
+mochilas;"SPRAYGROUND A1 
+INCLUYE BOLSILLO SECRETO";130 soles
+mochilas;"SPRAYGROUND A1 
+INCLUYE BOLSILLO SECRETO";130 soles
+mochilas;"SPRAYGROUND A1 
+NO INCLUYE BOLSILLO SECRETO ";150 soles
+mochilas;"SPRAYGROUND A1 
+NO INCLUYE BOLSILLO SECRETO ";150 soles
+mochilas;"SPRAYGROUND A1 
+NO INCLUYE BOLSILLO SECRETO ";119 soles
+mochilas;"SPRAYGROUND A1 
+INCLUYE BOLSILLO SECRETO";130 soles
+mochilas;"SPRAYGROUND A1 
+INCLUYE BOLSILLO SECRETO";130 soles
+mochilas;"SPRAYGROUND A1 
+INCLUYE BOLSILLO SECRETO";130 soles
+mochilas;"SPRAYGROUND A1 
+INCLUYE BOLSILLO SECRETO";130 soles
+mochilas;"SPRAYGROUND A1 
+INCLUYE BOLSILLO SECRETO";130 soles
+mochilas;"MOCHILA PORTA A1 
+MATERIAL LONA GRUESA ";65 soles
+mochilas;"MOCHILA PORTA A1 
+MATERIAL LONA GRUESA ";65 soles
+mochilas;"MOCHILA MARCA A1 
+MATERIAL BIOCUERO/ TAMAÑO OFICIO ";79 soles
+mochilas;"MOCHILA MARCA A1 
+MATERIAL BIOCUERO/ TAMAÑO OFICIO ";79 soles
+mochilas;"MOCHILA MARCA A1 
+MATERIAL BIOCUERO/ TAMAÑO OFICIO ";79 soles
+mochilas;"MOCHILA MARCA A1 
+MATERIAL BIOCUERO/ TAMAÑO OFICIO ";79 soles
+mochilas;"MOCHILA MARCA A1 
+MATERIAL BIOCUERO/ TAMAÑO OFICIO ";79 soles
+mochilas;"MOCHILA MARCA A1 
+MATERIAL BIOCUERO/ TAMAÑO OFICIO ";79 soles
+mochilas;"MOCHILA MARCA A1 
+MATERIAL BIOCUERO/ TAMAÑO OFICIO ";79 soles
+mochilas;"MOCHILA MARCA A1 
+MATERIAL BIOCUERO/ TAMAÑO OFICIO ";79 soles
+mochilas;"MOCHILA MARCA A1 
+MATERIAL BIOCUERO/ TAMAÑO OFICIO ";79 soles
+mochilas;"MOCHILA MARCA A1 
+MATERIAL BIOCUERO/ TAMAÑO OFICIO ";79 soles
+mochilas;"MOCHILA MARCA A1 
+MATERIAL BIOCUERO/ TAMAÑO OFICIO ";79 soles
+mochilas;"MOCHILA MARCA A1 
+MATERIAL BIOCUERO/ TAMAÑO OFICIO ";79 soles
+mochilas;"MOCHILA MARCA A1 
+MATERIAL BIOCUERO/ TAMAÑO OFICIO ";79 soles
+mochilas;"MOCHILA MARCA A1 
+MATERIAL BIOCUERO/ TAMAÑO OFICIO ";79 soles
+mochilas;"MOCHILA MARCA A1 
+MATERIAL BIOCUERO/ TAMAÑO OFICIO ";79 soles
+billeteras;Billetera negra ;Billetera negra 
+billeteras;Billetera oscura ;Billetera negra 
+bandoleras;Bandolera negra original;Bandolera negra original logo
