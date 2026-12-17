@@ -43,16 +43,135 @@ export const products = [
   {
     "id": "morrales-1",
     "category": "morrales",
-    "name": "Morral basico 1",
-    "description": "Morral basico 1",
+    "name": "Morral/ neceser",
+    "description": "49 soles",
     "image": "/products/morrales/morrales-01.webp"
   },
   {
     "id": "morrales-2",
     "category": "morrales",
-    "name": "Morral basico 2",
-    "description": "Morral basico 2",
+    "name": "Morral/ neceser",
+    "description": "49 soles",
     "image": "/products/morrales/morrales-02.webp"
+  },
+  {
+    "id": "morrales-3",
+    "category": "morrales",
+    "name": "Morral/ neceser",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-03.webp"
+  },
+  {
+    "id": "morrales-4",
+    "category": "morrales",
+    "name": "Morral/ neceser",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-04.webp"
+  },
+  {
+    "id": "morrales-5",
+    "category": "morrales",
+    "name": "Morral/ neceser",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-05.webp"
+  },
+  {
+    "id": "morrales-6",
+    "category": "morrales",
+    "name": "Morral/ neceser",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-06.webp"
+  },
+  {
+    "id": "morrales-7",
+    "category": "morrales",
+    "name": "MORRAL/ NECESER (A1)",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-07.webp"
+  },
+  {
+    "id": "morrales-8",
+    "category": "morrales",
+    "name": "MORRAL/ NECESER (A1)",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-08.webp"
+  },
+  {
+    "id": "morrales-9",
+    "category": "morrales",
+    "name": "MORRAL/ NECESER (A1)",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-09.webp"
+  },
+  {
+    "id": "morrales-10",
+    "category": "morrales",
+    "name": "MORRAL/ NECESER (A1)",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-10.webp"
+  },
+  {
+    "id": "morrales-11",
+    "category": "morrales",
+    "name": "MORRAL/ NECESER (A1)",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-11.webp"
+  },
+  {
+    "id": "morrales-12",
+    "category": "morrales",
+    "name": "MORRAL/ NECESER (A1)",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-12.webp"
+  },
+  {
+    "id": "morrales-13",
+    "category": "morrales",
+    "name": "MORRAL/ NECESER (A1)",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-13.webp"
+  },
+  {
+    "id": "morrales-14",
+    "category": "morrales",
+    "name": "MORRAL/ NECESER (A1)",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-14.webp"
+  },
+  {
+    "id": "morrales-15",
+    "category": "morrales",
+    "name": "MORRAL/ NECESER (A1)",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-15.webp"
+  },
+  {
+    "id": "morrales-16",
+    "category": "morrales",
+    "name": "MORRAL/ NECESER (A1)",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-16.webp"
+  },
+  {
+    "id": "morrales-17",
+    "category": "morrales",
+    "name": "MORRAL/ NECESER (A1)",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-17.webp"
+  },
+  {
+    "id": "morrales-18",
+    "category": "morrales",
+    "name": "MORRAL/ NECESER (A1)",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-18.webp"
+  },
+  {
+    "id": "morrales-19",
+    "category": "morrales",
+    "name": "MORRAL/ NECESER (A1)",
+    "description": "49 soles",
+    "image": "/products/morrales/morrales-19.webp"
   },
   {
     "id": "mochilas-1",
@@ -494,6 +613,48 @@ export const products = [
     "name": "MOCHILA MARCA A1 \nMATERIAL BIOCUERO/ TAMAÑO OFICIO",
     "description": "79 soles",
     "image": "/products/mochilas/mochilas-63.webp"
+  },
+  {
+    "id": "mochilas-64",
+    "category": "mochilas",
+    "name": "MOCHILA SPRAYGROUND A1 \nBOCA Y OJOS APELUCHADOS \nINCLUYE BOLSILLO SECRETO",
+    "description": "115 soles",
+    "image": "/products/mochilas/mochilas-64.webp"
+  },
+  {
+    "id": "mochilas-65",
+    "category": "mochilas",
+    "name": "MOCHILA SPRAYGROUND A1 \nBOCA Y OJOS APELUCHADOS \nINCLUYE BOLSILLO SECRETO",
+    "description": "115 soles",
+    "image": "/products/mochilas/mochilas-65.webp"
+  },
+  {
+    "id": "mochilas-66",
+    "category": "mochilas",
+    "name": "MOCHILA SPRAYGROUND A1 \nBOCA Y OJOS APELUCHADOS \nINCLUYE BOLSILLO SECRETO",
+    "description": "115 soles",
+    "image": "/products/mochilas/mochilas-66.webp"
+  },
+  {
+    "id": "mochilas-67",
+    "category": "mochilas",
+    "name": "MOCHILA SPRAYGROUND A1 / Sublimado \nIncluye bolsillo con cierre en el respaldar",
+    "description": "115 soles",
+    "image": "/products/mochilas/mochilas-67.webp"
+  },
+  {
+    "id": "mochilas-68",
+    "category": "mochilas",
+    "name": "MOCHILA SPRAYGROUND A1 / Sublimado \nIncluye bolsillo con cierre en el respaldar",
+    "description": "115 soles",
+    "image": "/products/mochilas/mochilas-68.webp"
+  },
+  {
+    "id": "mochilas-69",
+    "category": "mochilas",
+    "name": "MOCHILA SPRAYGROUND A1 / Sublimado \nIncluye bolsillo con cierre en el respaldar",
+    "description": "115 soles",
+    "image": "/products/mochilas/mochilas-69.webp"
   },
   {
     "id": "billeteras-1",

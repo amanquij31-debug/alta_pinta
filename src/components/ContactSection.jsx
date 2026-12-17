@@ -6,7 +6,7 @@ export default function ContactSection() {
     <section id="contacto" className="contact">
       <h2 className="contact__title">¿Te interesa alguna pieza?</h2>
       <p className="contact__desc">
-        Escríbenos y coordinamos disponibilidad, tallas y entrega.
+        Escríbenos y coordinamos disponibilidad y entrega.
       </p>
       <div className="contact__links">
         <a href={whatsappLink()} className="contact__link" target="_blank" rel="noreferrer">
